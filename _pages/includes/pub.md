@@ -11,7 +11,7 @@ DSMTrack: Decoupling Spectral Information with Bidirectional Mamba for Reliable 
 
 **Di Zhang**, Kunpeng Yang , Dian Li, Xiongxiong Jing, Xin He, Huifang Ma
 
-**IEEE Transactions on Geoscience and Remote Sensing(Volume: )**
+**IEEE Transactions on Geoscience and Remote Sensing(Volume:64)**
 
 <span class="journal-tag">中科院1区TOP CCF-B</span>  [**[Paper]**](https://ieeexplore.ieee.org/document/11816277)  [**[Code]**](https://github.com/RSII-NWNU/DSMTrack)
 
