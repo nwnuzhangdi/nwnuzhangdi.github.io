@@ -35,6 +35,13 @@ title: "团队建设"
 <div class="gallery-row">
 
   <div class="gallery-group">
+    <h3>2026.012 · 第十届视觉、图像与信号处理国际会议</h3>
+    <ul class="gallery-grid">
+      <li><a href="/images/activity/2026-12-14.jpg"><img src="/images/activity/2026-12-14.jpg" alt="2026年12月团队活动"></a></li>
+    </ul>
+  </div>
+
+  <div class="gallery-group">
     <h3>2026.08 · 第二十二届中国图像图形学会青年科学家会议</h3>
     <ul class="gallery-grid">
       <li><a href="/images/activity/2026-08-2.jpg"><img src="/images/activity/2026-08-2.jpg" alt="2026年8月团队活动"></a></li>

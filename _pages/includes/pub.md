@@ -73,11 +73,13 @@ A Coarse-to-Fine Progressive Fusion Network for Multimodal Semantic Segmentation
 
 ## - 📘 会议论文
 
-- `PRICAI 2026` Peicheng Yue, Di Zhang, Qianqian Niu, Yuhang Yan, Huifang Ma. UFP-Net: uncertainty-aware frequency-prior network for semi-supervised change detection[C]// Proceedings of the 23st Pacific Rim International Conference on Artificial Intelligence. 2026.   <span class="journal-tag">CCF-C</span> [**[Paper]**](https://2026.pricai.org/)
+- `PRICAI 2026` Peicheng Yue, **Di Zhang**, Qianqian Niu, Yuhang Yan, Huifang Ma. UFP-Net: uncertainty-aware frequency-prior network for semi-supervised change detection[C]// Proceedings of the 23st Pacific Rim International Conference on Artificial Intelligence. 2026.   <span class="journal-tag">CCF-C</span> [**[Paper]**](https://2026.pricai.org/)
 
 - `ICANN 2024` Wang C, **Zhang D**, Li X, et al. Weakly-supervised semantic segmentation via label re-assignment in dual-view framework[C]//International Conference on Artificial Neural Networks. Cham: Springer Nature Switzerland, 2024: 87-99.   <span class="journal-tag">CCF-C</span> [**[Paper]**](https://link.springer.com/chapter/10.1007/978-3-031-72338-4_7)
 
 
 ## - 📙 中文论文
 
-- `模式识别与人工智能 2021` 赵佳琦, **张迪**, 周勇, 等. 基于深度强化学习的遥感图像可解释目标检测方法[J]. 模式识别与人工智能, 2021, 34(9): 777-786.   <span class="journal-tag">北大核心 CCF-B</span> [**[Paper]**](http://manu46.magtech.com.cn/prai/CN/10.16451/j.cnki.issn1003-6059.202109001)
+- `计算机工程与科学 2026`王琛, **张迪**, 马慧芳, 等. 基于双视图网络和标签重分配的弱监督语义分割方法[J]. 计算机工程与科学, 2026, 48(11): 2016-2025.   <span class="journal-tag">北大核心, CCF-T2</span> [**[Paper]**](http://joces.nudt.edu.cn/CN/Y2026/V48/I11/2016)
+
+- `模式识别与人工智能 2021` 赵佳琦, **张迪**, 周勇, 等. 基于深度强化学习的遥感图像可解释目标检测方法[J]. 模式识别与人工智能, 2021, 34(9): 777-786.   <span class="journal-tag">北大核心, CCF-T2</span> [**[Paper]**](http://manu46.magtech.com.cn/prai/CN/10.16451/j.cnki.issn1003-6059.202109001)
