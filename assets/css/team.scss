@@ -1,173 +1,87 @@
 ---
 ---
-/* 人才培养页 */
-$team-ink: #173957;
-$team-blue: #166b9e;
-$team-line: #dae6ee;
-$team-font: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-
+/* 只用于人才培养页的硕士生名录 */
 .team-directory {
-  font-family: $team-font;
-  color: $team-ink;
+  margin: 2.7em 0;
 
-  h2, h3, p {
-    font-family: inherit;
-    line-height: 1.5;
-    margin: 0;
-  }
-
-  .team-member[hidden], .team-years[hidden] { display: none; }
-  .team-icon { flex: none; }
-
-  .team-toolbar {
+  .team-heading {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 10px;
-    margin: 0 0 16px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid $team-line;
+    gap: 1em;
+    margin-bottom: .7em;
 
     h2 {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      font-size: 22px;
-      .team-icon { color: $team-blue; width: 28px; height: 28px; }
-    }
-
-    .team-count {
-      color: #536f86;
-      font-weight: 400;
-      font-size: 15px;
-      padding-left: 11px;
-      border-left: 1px solid #c5d6e3;
-      line-height: 1.15;
+      margin: 0;
+      border: 0;
+      font-size: 1.16em;
     }
   }
 
-  .team-years {
-    display: flex;
-    gap: 3px;
-    padding: 3px;
-    background: #f1f6fa;
-    border-radius: 7px;
-
-    button {
-      font: 15px/1.5 $team-font;
-      color: #4b6276;
-      padding: 5px 14px;
-      border: none;
-      border-radius: 5px;
-      background: transparent;
-      cursor: pointer;
-      &:hover { color: $team-blue; background: #e1edf5; }
-      &[aria-pressed="true"] { background: $team-blue; color: white; font-weight: 600; }
-      &:focus-visible { outline: 2px solid $team-ink; outline-offset: 1px; }
-    }
+  .team-count {
+    font-size: .82em;
+    font-weight: 600;
+    color: #68756f;
   }
 
   .student-list {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 1.5em;
   }
 
   .team-member {
+    min-width: 0;
     display: flex;
-    align-items: center;
-    gap: 14px;
-    margin: 0;
-    padding: 16px 12px;
-    border: 1px solid $team-line;
-    border-radius: 8px;
-    background-color: #fff;
-    transition: border-color .2s, box-shadow .2s;
-
-    @media (hover: hover) {
-      &:hover {
-        border-color: #a6c9e0;
-        box-shadow: 0 4px 14px rgba($team-ink, .07);
-      }
-    }
+    gap: .85em;
+    align-items: flex-start;
+    padding: .9em .15em;
+    border-bottom: 1px solid #e6e9e7;
   }
 
   .student-photo {
+    width: 64px;
+    height: 76px;
     flex: none;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: .1em;
+  }
+
+  span.student-photo {
     display: grid;
     place-items: center;
-    width: 80px;
-    height: 106px;
-    object-fit: cover;
-    object-position: center 18%;
-    border-radius: 0;
-    background: #e6f1f8;
-    color: #416d8c;
-    font: 32px/1 "Songti SC", SimSun, serif;
+    background: #edf2ef;
+    color: #535d58;
   }
 
   .student-details {
-    flex: 1;
     min-width: 0;
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
 
-    h3 { font-size: 20px; letter-spacing: 0.04em; }
-
-    .team-year {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 2px 7px;
-      font-size: 14px;
-      color: #24638e;
-      background: #ecf5fb;
-      border-radius: 4px;
-      .team-icon { width: 16px; height: 16px; }
+    h3 {
+      font-size: .96em;
+      line-height: 1.4;
+      margin: .1em 0 .3em;
+      overflow-wrap: anywhere;
     }
 
-    p {
-      display: flex;
-      flex-basis: 100%;
-      gap: 7px;
-      font-size: 16px;
+    p { margin: .3em 0; }
+
+    .student-topic {
+      margin-top: .55em;
+      color: #535d58;
       line-height: 1.65;
-      color: #485f74;
-      text-wrap: balance;
-      .team-icon { margin-top: 3px; color: #218482; width: 19px; height: 19px; }
     }
-  }
 
-  @media (min-width: 1280px) {
-    .team-member { gap: 20px; padding-inline: 18px; }
+    .student-year { color: #7a847f; }
   }
 
   @media (max-width: 760px) {
-    .student-list { grid-template-columns: minmax(0, 1fr); gap: 10px; }
-    .team-member { padding-block: 14px; }
-    .student-details { gap: 9px; }
-    .team-toolbar { margin-bottom: 12px; }
+    margin: 2.3em 0;
+    .student-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
-  @media (max-width: 560px) {
-    .team-years { width: 100%; }
-    .team-years button { flex: 1; padding: 0; min-height: 44px; font-size: 14px; }
-  }
-
-  @media (max-width: 390px) {
-    .team-member { padding: 13px 10px; gap: 10px; }
-    .student-photo { width: 74px; height: 98px; }
-    .student-details p { font-size: 15px; }
-  }
-
-  @media print {
-    .team-years { display: none; }
-    .team-member { break-inside: avoid; }
+  @media (max-width: 480px) {
+    .student-list { grid-template-columns: 1fr; }
   }
 }
