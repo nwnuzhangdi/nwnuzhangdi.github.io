@@ -42,6 +42,13 @@ title: "团队建设"
 <div class="gallery-row">
 
   <div class="gallery-group">
+    <h3>2026.12 · 堆雪人·甘肃兰州</h3>
+    <ul class="gallery-grid">
+      <li><a href="/images/activity/2026-12-3.png"><img src="/images/activity/2026-12-3.png" alt="2026年12月 操场团建"></a></li>
+    </ul>
+  </div>
+
+  <div class="gallery-group">
     <h3>2026.08 · 翠湖公园·云南昆明</h3>
     <ul class="gallery-grid">
       <li><a href="/images/activity/2026-08-1.jpg"><img src="/images/activity/2026-08-1.jpg" alt="2026年8月 昆明翠湖团建"></a></li>
